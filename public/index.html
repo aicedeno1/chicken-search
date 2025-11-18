@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscar Chicken</title>
+</head>
+<body>
+    <h1>Búsqueda de Chickens</h1>
+    
+    <div>
+        <input type="number" id="chickenId" placeholder="Ingrese Chicken ID" min="1">
+        <button onclick="searchChicken()">Buscar</button>
+    </div>
+
+    <div id="result" style="display: none;">
+        <h2>Resultado:</h2>
+        <div id="chickenData"></div>
+    </div>
+
+    <div id="error" style="display: none;"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
